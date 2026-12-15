@@ -74,7 +74,7 @@ def iterateTree(node):
           iterateTree(childNode)
 
 startingNumberOfTickets = 200
-squares = [x**2 for x in range(2,15)] # 15*15 = 225
+squares = [x**2 for x in range(1,15)] # 15*15 = 225
 primes  = getPrimeNumbers(2,200)
 root = Node(0, 200, 0)
 populateChildren(root)
