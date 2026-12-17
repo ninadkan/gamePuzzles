@@ -15,3 +15,9 @@ impossible to progress (again irrespective of game scores).
 How many players are in the league?
 
 '''
+
+# Let the number of players in the league be N
+noOfPlayersInLeague = N
+# Each player wins  a,b,c,d where sum of all wins is (a+b+c+d+...) = (N-1)(N)/2
+# Max time one player can win = N-1
+# Min time one player can win = 0
